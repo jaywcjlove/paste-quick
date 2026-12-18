@@ -10,6 +10,14 @@
 <img alt="PasteQuick AppStore" src="https://jaywcjlove.github.io/sb/download/macos.svg" height="51">
 </a>
 
+## [v2.7.0](https://github.com/jaywcjlove/paste-quick/releases/tag/v2.7.0)
+
+1. feat: 重构状态栏菜单，加入可搜索的历史记录。
+2. feat: 将历史记录和设置整合到同一个窗口中。
+3. fix: 打开历史记录详情时，保持状态栏菜单搜索功能可用。
+4. fix: 从历史记录子菜单返回后，恢复状态栏菜单的搜索功能。
+5. fix: 为支持粘贴图片的应用，在快速粘贴中显示图片。
+
 ## [v2.6.0](https://github.com/jaywcjlove/paste-quick/releases/tag/v2.6.0)
 
 1. feat: 使用已安装密码应用初始化空白排除列表

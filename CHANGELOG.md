@@ -10,6 +10,14 @@ Changelog
 <img alt="PasteQuick AppStore" src="https://jaywcjlove.github.io/sb/download/macos.svg" height="51">
 </a>
 
+## [v2.7.0](https://github.com/jaywcjlove/paste-quick/releases/tag/v2.7.0)
+
+1. feat: rebuild the status bar menu with searchable history. 
+2. feat: show history and settings in one window. 
+3. fix: keep status menu search usable while a history detail is open. 
+4. fix: restore status menu search after a history submenu. 
+5. fix: show images in quick paste for apps that can paste them.
+
 ## [v2.6.0](https://github.com/jaywcjlove/paste-quick/releases/tag/v2.6.0)
 
 1. feat: seed an empty exclusion list with installed password apps.
