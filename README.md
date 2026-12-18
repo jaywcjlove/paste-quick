@@ -44,6 +44,8 @@ PasteQuick is continuously being optimized and developed to bring more convenien
 
 PasteQuick is powered by the [Model Context Protocol (MCP)](https://modelcontextprotocol.io), allowing AI assistants to directly access your clipboard.
 
+![Paste Quick Screenshot 5](./assets/screenshots-5.png)
+
 AI can retrieve, read, summarize, and analyze clipboard content, making it easy to build custom AI-powered workflows. Your clipboard data, now empowered by AI.
 
 ### Configure with Grok
