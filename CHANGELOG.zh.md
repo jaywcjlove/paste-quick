@@ -10,6 +10,11 @@
 <img alt="PasteQuick AppStore" src="https://jaywcjlove.github.io/sb/download/macos.svg" height="51">
 </a>
 
+## [v2.8.0](https://github.com/jaywcjlove/paste-quick/releases/tag/v2.8.0)
+
+1. fix: 设置页面的标签切换改为自适应宽度的分段选择器。
+2. fix: 优化启动和标签切换性能，避免加载完整历史记录。
+
 ## [v2.7.0](https://github.com/jaywcjlove/paste-quick/releases/tag/v2.7.0)
 
 1. feat: 重构状态栏菜单，加入可搜索的历史记录。

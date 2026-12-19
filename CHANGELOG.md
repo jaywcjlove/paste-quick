@@ -10,6 +10,11 @@ Changelog
 <img alt="PasteQuick AppStore" src="https://jaywcjlove.github.io/sb/download/macos.svg" height="51">
 </a>
 
+## [v2.8.0](https://github.com/jaywcjlove/paste-quick/releases/tag/v2.8.0)
+
+1. fix: use a fitted segmented picker for the settings tabs. 
+2. fix: keep launch and tab switches off the full history load. 
+
 ## [v2.7.0](https://github.com/jaywcjlove/paste-quick/releases/tag/v2.7.0)
 
 1. feat: rebuild the status bar menu with searchable history. 
